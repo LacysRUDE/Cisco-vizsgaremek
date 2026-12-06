@@ -1,8 +1,10 @@
 (https://github.com/user-attachments/files/34249765/Kaszino_projektotlet_szakmai_vizsga.docx)
 # Cisco-vizsgaremek 
 Cisco vizsgaremek: ,keszitette:Gyugel Ádám,Lelovics Bence,Hársch László
-Ár ajánlat: https://turristvanszakkozepisk-my.sharepoint.com/:x:/r/personal/harschlaszlo_turr_hu/_layouts/15/Doc.aspx?sourcedoc=%7B7EBA3B01-EF0F-4001-8EA4-2ADE5F6FB7A3%7D&file=Arajanlat%20(3).xlsx&action=default&mobileredirect=true&DefaultItemOpen=1&wdwpf=c
-Protokollok: https://turristvanszakkozepisk-my.sharepoint.com/:w:/r/personal/harschlaszlo_turr_hu/_layouts/15/Doc.aspx?sourcedoc=%7B71459CC8-1C28-4191-A073-86CF3858375F%7D&file=Protokollok.docx&action=default&mobileredirect=true&DefaultItemOpen=1&wdwpf=c
-IP-Cimzés: https://turristvanszakkozepisk-my.sharepoint.com/:w:/r/personal/harschlaszlo_turr_hu/_layouts/15/Doc.aspx?sourcedoc=%7B8FC548A4-E22C-420A-908E-9A1F99241A15%7D&file=IP-cimzes.docx&action=default&mobileredirect=true&DefaultItemOpen=1&wdwpf=c
+Részletes leirás: https://turristvanszakkozepisk-my.sharepoint.com/:w:/g/personal/harschlaszlo_turr_hu/IQCs9dS7InD4S4_QSiVgb1zPAccEnjqy3euJ6WTcS4BZRcs?e=afBDRI
+Ár ajánlat: https://turristvanszakkozepisk-my.sharepoint.com/:x:/g/personal/harschlaszlo_turr_hu/IQA8QUnTWfvMQavbk82D399KAVY4oEtZtdFlelBC8h6Xi2c?e=hSafie
+Protokollok:
+IP-Cimzés: https://turristvanszakkozepisk-my.sharepoint.com/:x:/g/personal/harschlaszlo_turr_hu/IQBLxzS-funhRYxE7SXDeyn1AXa0K7DHfU8k_1C_zcWaiHs?e=bLcV6j
+Szerződés: https://turristvanszakkozepisk-my.sharepoint.com/:w:/g/personal/harschlaszlo_turr_hu/IQDPtSWdq3NgTKo8ub0yXdV8AeuRab7pQS9Gvw0Hpwi4ELs?e=FcTkXg
 
 [Kaszino_projektotlet_szakmai_vizsga.docx](https://github.com/user-attachments/files/34249769/Kaszino_projektotlet_szakmai_vizsga.docx)
